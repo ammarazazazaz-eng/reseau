@@ -1,0 +1,8 @@
+{
+  "name": "NETMASTER ACADEMY",
+  "description": "Master Networking. Build Your Future. Multilingual interactive networking engineering academy with live labs, subnet calculators, CLI simulator, and AI Tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
